@@ -1,0 +1,25 @@
+2026-12-29T21:57:38.840+00:00 backend pid 4628
+2026-12-29T21:57:38.854+00:00 sink pid 19588
+2026-12-29T21:57:42.913+00:00 producer pid 30636
+2026-12-29T21:57:44.772+00:00 loaded offset 0 lag 150 iceberg 0
+2026-12-29T21:57:44.791+00:00 decision pid 18032
+2026-12-29T21:57:56.829+00:00 run1 offset 10 lag 140 iceberg 10
+2026-12-29T21:58:11.875+00:00 run1 offset 25 lag 125 iceberg 25
+2026-12-29T21:58:26.920+00:00 run1 offset 39 lag 111 iceberg 35
+2026-12-29T21:58:41.950+00:00 run1 offset 54 lag 96 iceberg 50
+2026-12-29T21:58:56.992+00:00 run1 offset 69 lag 81 iceberg 65
+2026-12-29T21:59:02.558+00:00 forced stop 1 processed 75
+2026-12-29T21:59:02.567+00:00 stop offset 75 lag 75 iceberg 70
+2026-12-29T21:59:22.556+00:00 paused offset 75 lag 75 iceberg 75
+2026-12-29T22:00:02.558+00:00 paused offset 75 lag 75 iceberg 75
+2026-12-29T22:00:57.567+00:00 paused offset 75 lag 75 iceberg 75
+2026-12-29T22:01:02.560+00:00 decision pid 27516
+2026-12-29T22:01:02.566+00:00 run2 offset 75 lag 75 iceberg 75
+2026-12-29T22:01:14.603+00:00 run2 offset 85 lag 65 iceberg 85
+2026-12-29T22:01:26.620+00:00 run2 offset 97 lag 53 iceberg 95
+2026-12-29T22:01:38.660+00:00 run2 offset 109 lag 41 iceberg 105
+2026-12-29T22:01:50.686+00:00 run2 offset 121 lag 29 iceberg 120
+2026-12-29T22:02:02.709+00:00 run2 offset 133 lag 17 iceberg 130
+2026-12-29T22:02:14.744+00:00 run2 offset 144 lag 6 iceberg 140
+2026-12-29T22:02:20.185+00:00 done offset 150 lag 0 iceberg 150
+{'pause_s': 119.99999999999994, 'active_s': 155.2030000000001, 'wall_s': 275.203, 'rate': 57.98856980857325, 'rate_with_pause': 32.70313186992875}

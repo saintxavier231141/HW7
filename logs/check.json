@@ -1,0 +1,26 @@
+{
+  "sent": 150,
+  "rows": 150,
+  "distinct": 150,
+  "missing": [],
+  "extra": [],
+  "duplicates": [],
+  "last_before": 74,
+  "first_after": 75,
+  "grades": {
+    "unknown": 57,
+    "middle": 32,
+    "lead": 18,
+    "senior": 24,
+    "junior": 19
+  },
+  "modes": {
+    "не указано": 12,
+    "удалённо": 74,
+    "офис": 35,
+    "гибрид": 29
+  },
+  "full_seconds": 277.001,
+  "first_seconds": 75.443,
+  "second_seconds": 75.181
+}

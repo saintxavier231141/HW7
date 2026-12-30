@@ -1,0 +1,5 @@
+
+Consumer group 'php-decision' has no active members.
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+php-decision    vacancies       0          75              150             75              -               -               -
